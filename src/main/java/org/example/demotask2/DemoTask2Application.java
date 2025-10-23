@@ -10,7 +10,6 @@ public class DemoTask2Application {
     public static void main(String[] args) {
         SpringApplication.run(DemoTask2Application.class, args);
     }
-
 }
 
 
